@@ -1,0 +1,295 @@
+.title-container {
+  position: relative;
+  border: 2px solid #2b3a55;
+  padding: 0px 30px;
+  text-align: center;
+  border-radius: 8px;
+  width: fit-content;
+}
+
+.title-container-light{
+    border-color: #e5e7eb;
+    color: #000000;
+}
+
+.title-container-dark{
+    border-color: #374151;
+    color: #e5e7eb;
+}
+
+.name-light {
+    color: #000000;
+    padding: 15px 10px;
+    margin: 0px;
+    font-weight: 800;
+}
+
+.name-dark {
+    color: #cbcfd6;
+    padding: 15px 10px;
+    margin: 0px;
+    font-weight: 800;
+}
+
+.content-span-dark{
+    color: white;
+    font-weight: 600;
+}
+
+.content-p-dark{
+    color: #646a77;
+}
+
+.title-container h1 {
+  letter-spacing: 15px;  
+}
+
+.hero-content{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 60%;
+}
+
+.download-cv-button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.download-cv-btn-dark{
+    background-color: #1F2937;
+    color: #cbcfd6;
+    border: 1px solid #cbcfd6;
+    outline: none;
+}
+
+.download-cv-btn-light{
+    background-color: #1D4ED8;
+    color: white;
+    border: 1px solid #1D4ED8;
+    outline: none;
+}
+
+
+.quote-divider{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.line{
+  width: 120px;
+  height: 2px;
+  background: #6b7280;
+}
+
+.quote-icon{
+  color: #6b7280;
+  font-size: 18px;
+}
+
+
+
+.hero-p-content-2{
+    margin: 0px;
+    text-align: center;
+}
+
+.hero-p-content-1{
+    text-align: center;
+    margin: 20px 0px 0px 0px;
+}
+.content-p-light{
+    color: #646a77;
+}
+.content-span-light{
+    color: #000000;
+    font-weight: 600;
+}
+
+@media (max-width:1200px) {
+    .hero-content{
+        width: 80%;
+    }
+}
+
+@media (max-width:677px) {
+    .hero-content{
+        width: 95%;
+    }
+
+    .hero-p-content-1, .hero-p-content-2{
+        text-align: justify;
+        font-size: 12px;
+    }
+}
+
+@media (min-width:1113px) {
+    .hero-content{
+        width: 60%;
+    }
+}
+
+@media (min-width:1360px) {
+    .hero-content{
+        width: 50%;
+    }
+}
+
+.title-badge {
+  position: absolute;
+  top: -12px;
+  right: 20px;
+  background: #0f172a;
+  padding: 2px 10px;
+  font-size: 14px;
+  border-radius: 6px;
+  color: #38bdf8;
+  border: 1px solid #38bdf8;
+}
+
+.hero-main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 80vh;
+}
+
+
+.about{
+    height: 80vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0px 100px;
+}
+
+@media (max-width:667px) {
+    .about{
+        padding: 10px 20px;
+        height: fit-content;
+        margin-top: 80px;
+    }
+    .para-about{
+        font-size: 12px;
+    }
+}
+
+.profile-pic{
+    width: 60px;
+    height: 60px;
+    border-radius: 50px;
+    border: 5px solid greenyellow;
+
+}
+
+.profilie-container{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+
+.spanfor-light{
+    border: #6b7280 1px solid;
+    padding: 2px 10px;
+    border-radius: 0px 10px 10px 10px;
+}
+
+.spanfor-dark{
+    border: #6b7280 1px solid;
+    padding: 2px 10px;
+    border-radius: 0px 10px 10px 10px;
+}
+
+.about-outlook{
+    border: 1px solid #646a77;
+    padding: 20px;
+    margin-top: 10px;
+    border-radius: 20px 0px 20px 20px;
+}
+
+.para-about{
+    text-align: justify;
+}
+
+.about-head{
+    display: flex;
+    justify-content: center;
+}
+
+.aboutmyself-dark{
+    background-color: #2b3a55;
+}
+
+
+/*  */
+
+.marquee{
+  width:100%;
+  overflow:hidden;
+  margin-top: 80px;
+}
+
+.track{
+  display:flex;
+  gap:40px;
+  width:max-content;
+  animation: scroll 13s linear infinite;
+}
+
+.skill-img{
+  height:80px;
+}
+
+@keyframes scroll{
+  from{
+    transform: translateX(0);
+  }
+  to{
+    transform: translateX(-50%);
+  }
+}
+
+/*  */
+
+.skils-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+@media (max-width:667px) {
+    .skill-img{
+        height: 40px;
+    }   
+}
+
+
+.project-collections-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+.Head{
+    font-weight: 600;
+}
+
+
+
+.fooder-container{
+    padding: 0px;
+    margin: 0px;
+}
