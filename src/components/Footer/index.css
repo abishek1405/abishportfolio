@@ -1,71 +1,116 @@
-.footer-section{
-  background:#020b1a;
-  color:white;
-  padding:40px 40px 10px 40px;
+.footer-section {
+  background: #020b1a;
+  color: white;
+  padding: 40px 40px 10px 40px;
 }
 
-.profile-box{
-  display:flex;
-  align-items:center;
-  gap:10px;
+.profile-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
 }
 
-.profile-img{
-  width:50px;
-  height:50px;
-  border-radius:50%;
+.profile-img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  flex-shrink: 0;
 }
 
-.social-icons a{
-  margin-right:12px;
-  font-size:20px;
-  color:white;
-  transition:0.3s;
+.social-icons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 12px;
 }
 
-.social-icons a:hover{
-  color:#0d6efd;
+.social-icons a {
+  font-size: 20px;
+  color: white;
+  transition: 0.3s;
 }
 
-.nav-links a{
-  margin-left:20px;
-  color:white;
-  text-decoration:none;
-  transition:0.3s;
+.social-icons a:hover {
+  color: #0d6efd;
 }
 
-.nav-links a:hover{
-  color:#0d6efd;
+.nav-links a {
+  margin-left: 20px;
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
 }
 
-.go-top{
-  border-radius:20px;
+.nav-links a:hover {
+  color: #0d6efd;
 }
 
-.copyright{
-  margin-top:20px;
-  font-size:14px;
-  color:#aaa;
+.go-top {
+  border-radius: 20px;
 }
 
-.rocket-anim{
-  display:inline-block;
+.copyright {
+  margin-top: 20px;
+  font-size: 14px;
+  color: #aaa;
+}
+
+.rocket-anim {
+  display: inline-block;
   animation: rocketMove 1.5s ease-in-out infinite;
 }
 
-.go-top{
-  display:inline-block;
+.go-top {
+  display: inline-block;
   animation: floatButton 1.5s ease-in-out infinite;
 }
 
-@keyframes floatButton{
-  0%{
-    transform: translateY(0);
+@keyframes floatButton {
+  0%   { transform: translateY(0); }
+  50%  { transform: translateY(-6px); }
+  100% { transform: translateY(0); }
+}
+
+/* ── Mobile ── */
+@media (max-width: 767px) {
+  .footer-section {
+    padding: 30px 20px 10px;
   }
-  50%{
-    transform: translateY(-6px);
+
+  .nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
   }
-  100%{
-    transform: translateY(0);
+
+  .nav-links a {
+    margin-left: 0;
+    font-size: 14px;
+  }
+
+  .social-icons {
+    justify-content: flex-start;
+    gap: 14px;
+  }
+
+  .copyright {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .profile-box {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .social-icons {
+    gap: 12px;
+  }
+
+  .social-icons a {
+    font-size: 18px;
   }
 }

@@ -18,7 +18,12 @@ import node from "../../assets/node.webp"
 import mongo from "../../assets/mongo.png"
 import Project from "../Projects"
 import Footer  from "../Footer";
+import { useTypewriter } from "../useTypewriter";
+import Contact from "../contact";
 import "./index.css"
+import { motion } from "framer-motion"
+import { fadeUp, fadeLeft, fadeRight, staggerContainer, staggerItem, viewport } from "../useScrollReveals"
+
 
 function Home() {
   const items = [{title: '2018'}, {title: '2019'}]
@@ -65,6 +70,8 @@ function Home() {
   };
 
   const wishes = getWish();
+
+  const typedText = useTypewriter();
   return (
     <div className="main">
       <Navbar />
@@ -73,10 +80,20 @@ function Home() {
           <span className={`${nameofDev} title-badge`}>&lt; / &gt; Coder</span>
           <h1 className={`${nameofcolor}`}>ABISHEK </h1>
         </div>
+
+         <div className="hero-content">
+          <p className={`hero-p-content-1 ${contentofcolor}`}>
+            <span className="typewriter-role">{typedText}</span>
+            <span className="typewriter-cursor">|</span>
+          </p>
+          <br />
+          <p className={`hero-p-content-2 ${contentofcolor}`}>
+            I design and develop responsive, user-friendly websites...
+          </p>
+        </div>
+
         <div className="hero-content">
           <p className={`hero-p-content-1 ${contentofcolor}`}>Certified <span className={spandark}>Full-Stack Web Developer</span> specializing in building modern and scalable web applications using React, Node.js, Django, and MongoDB.</p>
-          <br />
-          <p className={`hero-p-content-2 ${contentofcolor}`}>I design and develop responsive, user-friendly websites and web applications with a focus on performance, clean architecture, and great user experience. I enjoy solving real-world problems through technology and continuously learning new tools to improve my development skills.</p>
         </div>
         <div>
           <button className={`download-cv-button mt-3 ${downloadbtn}`}>Download CV <FaCloudDownloadAlt size={20} /></button>
@@ -87,7 +104,13 @@ function Home() {
         <GiTwirlyFlower />
         <div className="line"></div>
       </div>
-      <div className="about" id="about">
+   
+   
+   
+      <motion.div className="about" id="about" variants={fadeLeft}
+  initial="hidden"
+  whileInView="show"
+  viewport={viewport}>
         <div className="about-head">
           <h1 className="Head">About</h1>
         </div>
@@ -107,9 +130,9 @@ function Home() {
             </p>
           </div>
         </div>
-      </div>
+      </motion.div>
 
-      <div className="skils-container" id="skills">
+      <motion.div className="skils-container" id="skills" variants={fadeUp} initial="hidden" whileInView="show" viewport={viewport}>
         <h1 className="Head">Skills</h1>
         <div className="marquee">
           <div className="track">
@@ -118,19 +141,25 @@ function Home() {
             ))}
           </div>
         </div>
-      </div>
+      </motion.div>
 
    
-    <div className="chrono-wrapper" id="experience">
+    <motion.div className="chrono-wrapper" id="experience" variants={fadeRight} initial="hidden" whileInView="show" viewport={viewport}>
       <div className="chrono-container">
         <Timeline />
       </div>
-    </div>
+    </motion.div>
 
 
-    <div className="project-collections-container" id="projects">
+    <motion.div className="project-collections-container" id="projects" variants={fadeUp} initial="hidden" whileInView="show" viewport={viewport}>
         <Project/>
-    </div>
+    </motion.div>
+
+    <motion.div id="contact"  variants={fadeUp} initial="hidden" whileInView="show" viewport={viewport}>
+      <Contact />
+    </motion.div>
+
+
 
     <div className="fooder-container">
       <Footer/>

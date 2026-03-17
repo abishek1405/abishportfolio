@@ -7,141 +7,229 @@
   width: fit-content;
 }
 
-.title-container-light{
-    border-color: #e5e7eb;
-    color: #000000;
+.title-container-light {
+  border-color: #e5e7eb;
+  color: #000000;
 }
 
-.title-container-dark{
-    border-color: #374151;
-    color: #e5e7eb;
+.title-container-dark {
+  border-color: #374151;
+  color: #e5e7eb;
 }
 
 .name-light {
-    color: #000000;
-    padding: 15px 10px;
-    margin: 0px;
-    font-weight: 800;
+  color: #000000;
+  padding: 15px 10px;
+  margin: 0px;
+  font-weight: 800;
 }
 
 .name-dark {
-    color: #cbcfd6;
-    padding: 15px 10px;
-    margin: 0px;
-    font-weight: 800;
+  color: #cbcfd6;
+  padding: 15px 10px;
+  margin: 0px;
+  font-weight: 800;
 }
 
-.content-span-dark{
-    color: white;
-    font-weight: 600;
+.content-span-dark {
+  color: white;
+  font-weight: 600;
 }
 
-.content-p-dark{
-    color: #646a77;
+.content-p-dark {
+  color: #646a77;
 }
 
 .title-container h1 {
-  letter-spacing: 15px;  
+  letter-spacing: 8px;
 }
 
-.hero-content{
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    width: 60%;
+@media (max-width: 480px) {
+  .title-container h1 {
+    letter-spacing: 4px;
+    font-size: 22px;
+  }
 }
 
-.download-cv-button{
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 8px;
-    padding: 8px 16px;
-    border-radius: 6px;
-    cursor: pointer;
-    margin-top: 10px;
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 60%;
 }
 
-.download-cv-btn-dark{
-    background-color: #1F2937;
-    color: #cbcfd6;
-    border: 1px solid #cbcfd6;
-    outline: none;
+.download-cv-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 8px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 10px;
+  font-size: 14px;
 }
 
-.download-cv-btn-light{
-    background-color: #1D4ED8;
-    color: white;
-    border: 1px solid #1D4ED8;
-    outline: none;
+.download-cv-btn-dark {
+  background-color: #1F2937;
+  color: #cbcfd6;
+  border: 1px solid #cbcfd6;
+  outline: none;
 }
 
+.download-cv-btn-light {
+  background-color: #1D4ED8;
+  color: white;
+  border: 1px solid #1D4ED8;
+  outline: none;
+}
 
-.quote-divider{
+.quote-divider {
   display: flex;
   align-items: center;
   justify-content: center;
   gap: 12px;
 }
 
-.line{
+.line {
   width: 120px;
   height: 2px;
   background: #6b7280;
 }
 
-.quote-icon{
+.quote-icon {
   color: #6b7280;
   font-size: 18px;
 }
 
-
-
-.hero-p-content-2{
-    margin: 0px;
-    text-align: center;
+.hero-p-content-2 {
+  margin: 0px;
+  text-align: center;
 }
 
-.hero-p-content-1{
-    text-align: center;
-    margin: 20px 0px 0px 0px;
-}
-.content-p-light{
-    color: #646a77;
-}
-.content-span-light{
-    color: #000000;
-    font-weight: 600;
+.hero-p-content-1 {
+  text-align: center;
+  margin: 20px 0px 0px 0px;
 }
 
-@media (max-width:1200px) {
-    .hero-content{
-        width: 80%;
-    }
+.content-p-light {
+  color: #646a77;
 }
 
-@media (max-width:677px) {
-    .hero-content{
-        width: 95%;
-    }
-
-    .hero-p-content-1, .hero-p-content-2{
-        text-align: justify;
-        font-size: 12px;
-    }
+.content-span-light {
+  color: #000000;
+  font-weight: 600;
 }
 
-@media (min-width:1113px) {
-    .hero-content{
-        width: 60%;
-    }
+/* Hero section — flexible height so content isn't clipped on short screens */
+.hero-main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 80vh;
+  padding: 80px 16px 40px;
+  box-sizing: border-box;
 }
 
-@media (min-width:1360px) {
-    .hero-content{
-        width: 50%;
-    }
+/* About section */
+.about {
+  min-height: unset;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 60px 100px;
+}
+
+.profile-pic {
+  width: 60px;
+  height: 60px;
+  border-radius: 50px;
+  border: 5px solid greenyellow;
+}
+
+.profilie-container {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.spanfor-light {
+  border: #6b7280 1px solid;
+  padding: 2px 10px;
+  border-radius: 0px 10px 10px 10px;
+}
+
+.spanfor-dark {
+  border: #6b7280 1px solid;
+  padding: 2px 10px;
+  border-radius: 0px 10px 10px 10px;
+}
+
+.about-outlook {
+  border: 1px solid #646a77;
+  padding: 20px;
+  margin-top: 10px;
+  border-radius: 20px 0px 20px 20px;
+}
+
+.para-about {
+  text-align: justify;
+}
+
+.about-head {
+  display: flex;
+  justify-content: center;
+}
+
+.aboutmyself-dark {
+  background-color: #2b3a55;
+}
+
+/* Skills marquee */
+.marquee {
+  width: 100%;
+  overflow: hidden;
+  margin-top: 80px;
+}
+
+.track {
+  display: flex;
+  gap: 40px;
+  width: max-content;
+  animation: scroll 13s linear infinite;
+}
+
+.skill-img {
+  height: 80px;
+}
+
+@keyframes scroll {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+
+.skils-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.project-collections-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.Head {
+  font-weight: 600;
+}
+
+.fooder-container {
+  padding: 0px;
+  margin: 0px;
 }
 
 .title-badge {
@@ -156,140 +244,94 @@
   border: 1px solid #38bdf8;
 }
 
-.hero-main{
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    height: 80vh;
-}
+/* ── Responsive breakpoints ── */
 
+@media (max-width: 677px) {
+  .hero-content {
+    width: 95%;
+  }
 
-.about{
-    height: 80vh;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    padding: 0px 100px;
-}
-
-@media (max-width:667px) {
-    .about{
-        padding: 10px 20px;
-        height: fit-content;
-        margin-top: 80px;
-    }
-    .para-about{
-        font-size: 12px;
-    }
-}
-
-.profile-pic{
-    width: 60px;
-    height: 60px;
-    border-radius: 50px;
-    border: 5px solid greenyellow;
-
-}
-
-.profilie-container{
-    display: flex;
-    flex-direction: column;
-    align-items: flex-end;
-}
-
-
-.spanfor-light{
-    border: #6b7280 1px solid;
-    padding: 2px 10px;
-    border-radius: 0px 10px 10px 10px;
-}
-
-.spanfor-dark{
-    border: #6b7280 1px solid;
-    padding: 2px 10px;
-    border-radius: 0px 10px 10px 10px;
-}
-
-.about-outlook{
-    border: 1px solid #646a77;
-    padding: 20px;
-    margin-top: 10px;
-    border-radius: 20px 0px 20px 20px;
-}
-
-.para-about{
+  .hero-p-content-1,
+  .hero-p-content-2 {
     text-align: justify;
-}
-
-.about-head{
-    display: flex;
-    justify-content: center;
-}
-
-.aboutmyself-dark{
-    background-color: #2b3a55;
-}
-
-
-/*  */
-
-.marquee{
-  width:100%;
-  overflow:hidden;
-  margin-top: 80px;
-}
-
-.track{
-  display:flex;
-  gap:40px;
-  width:max-content;
-  animation: scroll 13s linear infinite;
-}
-
-.skill-img{
-  height:80px;
-}
-
-@keyframes scroll{
-  from{
-    transform: translateX(0);
+    font-size: 13px;
   }
-  to{
-    transform: translateX(-50%);
+
+  .hero-main {
+    padding: 80px 16px 32px;
   }
 }
 
-/*  */
+@media (max-width: 667px) {
+  .about {
+    padding: 40px 20px;
+    margin-top: 40px;
+  }
 
-.skils-container{
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
+  .para-about {
+    font-size: 13px;
+  }
+
+  .skill-img {
+    height: 40px;
+  }
+
+  .track {
+    gap: 24px;
+  }
 }
 
-@media (max-width:667px) {
-    .skill-img{
-        height: 40px;
-    }   
+@media (max-width: 480px) {
+  .about {
+    padding: 30px 14px;
+    margin-top: 30px;
+  }
+
+  .download-cv-button {
+    font-size: 13px;
+    padding: 7px 16px;
+  }
+
+  .title-badge {
+    font-size: 11px;
+    right: 10px;
+    padding: 2px 8px;
+  }
+}
+
+@media (min-width: 678px) and (max-width: 1200px) {
+  .hero-content {
+    width: 80%;
+  }
+}
+
+@media (min-width: 1113px) {
+  .hero-content {
+    width: 60%;
+  }
+}
+
+@media (min-width: 1360px) {
+  .hero-content {
+    width: 50%;
+  }
 }
 
 
-.project-collections-container{
-    display: flex;
-    flex-direction: column;
-    align-items: center;
+
+
+.typewriter-role {
+  color: #38bdf8;
+  font-weight: 600;
 }
 
-
-.Head{
-    font-weight: 600;
+.typewriter-cursor {
+  color: #38bdf8;
+  animation: blink 0.75s step-end infinite;
+  margin-left: 2px;
 }
 
-
-
-.fooder-container{
-    padding: 0px;
-    margin: 0px;
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0; }
 }
